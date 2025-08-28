@@ -7,7 +7,7 @@ process_every_n = 2
 frame_count = 0
 status_text = "Processing"
 
-Sean = face_recognition.load_image_file("Sean1.png")
+Sean = face_recognition.load_image_file("Sean.jpg")
 Sean_encoding = face_recognition.face_encodings(Sean)[0]
 Sean_loc = face_recognition.face_locations(Sean)
 
